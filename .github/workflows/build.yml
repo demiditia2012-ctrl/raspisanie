@@ -31,4 +31,3 @@ jobs:
           name: Raspisanie-APK
           path: out/
           if-no-files-found: error
-
